@@ -1,9 +1,15 @@
 # Changelog
 
+## [0.5.0](https://github.com/leandrocp/mdex_mermaid/compare/v0.4.0...v0.5.0) (2026-12-29)
+
 ### Breaking Changes
 
 - Require Elixir 1.16
 - mdex 0.16 needs a parser. To migrate, add `{:mdex_native, "~> 0.5"}` or `{:mdex_pure, "~> 0.1"}` to your deps.
+
+### Features
+
+- **Breaking:** Require Elixir 1.16 in [\#68](https://github.com/leandrocp/mdex_mermaid/pull/68)
 
 ## [0.4.0](https://github.com/leandrocp/mdex_mermaid/compare/v0.3.6...v0.4.0) (2026-10-01)
 
