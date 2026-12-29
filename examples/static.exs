@@ -1,5 +1,6 @@
 Mix.install([
-  {:mdex_mermaid, path: ".."}
+  {:mdex_mermaid, path: ".."},
+  {:mdex_native, "~> 0.5"}
 ])
 
 markdown = """
